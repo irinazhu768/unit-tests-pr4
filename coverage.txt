@@ -1,0 +1,3 @@
+ok  	github.com/irinazhu768/unit-tests-pr4	1.071s	coverage: 100.0% of statements
+github.com/irinazhu768/unit-tests-pr4/password.go:30:	PasswordOK	100.0%
+total:							(statements)	100.0%

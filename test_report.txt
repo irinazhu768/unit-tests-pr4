@@ -1,0 +1,22 @@
+=== RUN   TestValidPasswordIsAccepted
+--- PASS: TestValidPasswordIsAccepted (0.00s)
+=== RUN   TestSevenCharsIsRejectedAsTooShort
+--- PASS: TestSevenCharsIsRejectedAsTooShort (0.00s)
+=== RUN   TestEightCharsOnLowerBoundIsAccepted
+--- PASS: TestEightCharsOnLowerBoundIsAccepted (0.00s)
+=== RUN   TestPasswordWithSpaceIsRejected
+--- PASS: TestPasswordWithSpaceIsRejected (0.00s)
+=== RUN   TestPasswordWithoutDigitIsRejected
+--- PASS: TestPasswordWithoutDigitIsRejected (0.00s)
+=== RUN   TestPasswordWithoutLetterIsRejected
+--- PASS: TestPasswordWithoutLetterIsRejected (0.00s)
+=== RUN   TestUpperLengthBound
+=== RUN   TestUpperLengthBound/32_символи_на_межі_приймаються
+=== RUN   TestUpperLengthBound/33_символи_відхиляються_як_задовгі
+--- PASS: TestUpperLengthBound (0.00s)
+    --- PASS: TestUpperLengthBound/32_символи_на_межі_приймаються (0.00s)
+    --- PASS: TestUpperLengthBound/33_символи_відхиляються_як_задовгі (0.00s)
+=== RUN   TestCyrillicLettersCountAsLetters
+--- PASS: TestCyrillicLettersCountAsLetters (0.00s)
+PASS
+ok  	github.com/irinazhu768/unit-tests-pr4	0.938s
